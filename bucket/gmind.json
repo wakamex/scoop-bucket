@@ -1,13 +1,13 @@
 {
-    "version": "0.3.1",
+    "version": "0.4.0",
     "description": "Cross-platform Rust toolkit for EVE Frontier Ghost Protocol",
     "homepage": "https://github.com/wakamex/ghost-mind",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wakamex/ghost-mind/releases/download/v0.3.1/gmind-v0.3.1-x86_64-pc-windows-msvc.zip",
-            "hash": "88a5811a7ae521d0e663a88dcc8ecc51ebf4c211c141b4d34e0a297e38eb9a35",
-            "extract_dir": "gmind-v0.3.1-x86_64-pc-windows-msvc"
+            "url": "https://github.com/wakamex/ghost-mind/releases/download/v0.4.0/gmind-v0.4.0-x86_64-pc-windows-msvc.zip",
+            "hash": "ac0a01406da296978864d7cba7851c1954a6e173ee0b75a7058dad947d8947bf",
+            "extract_dir": "gmind-v0.4.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
